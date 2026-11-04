@@ -1,3 +1,7 @@
+---
+layout: null
+---
+
 <head>
 <link rel="icon" href="/supaiku-hinnto/favicon.ico" type="image/x-icon">
 </head>
