@@ -1,3 +1,7 @@
+<head>
+<link rel="icon" href="./favicon.ico" type="image/x-icon">
+</head>
+
 <link rel="icon" type="image/png" href="/supaiku-hinnto/logo.png">
 
 <style>
