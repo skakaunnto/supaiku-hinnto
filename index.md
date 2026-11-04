@@ -1,8 +1,6 @@
 <head>
-<link rel="icon" href="./favicon.ico" type="image/x-icon">
+<link rel="icon" href="/supaiku-hinnto/favicon.ico" type="image/x-icon">
 </head>
-
-<link rel="icon" type="image/png" href="/supaiku-hinnto/logo.png">
 
 <style>
 /* 全体のフォントなどの基本調整（フォントの外部読み込みを廃止し、システムの標準フォントに任せる） */
