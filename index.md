@@ -87,6 +87,8 @@ SPIKE アプリのナレッジベースに準拠した公式のモジュール�
 
 [📥 ここをクリックしてVS Code用のオフライン辞書（拡張機能）をダウンロードする](./extension.spike-hint.vsix)
 
+[📥 ここをクリックしてVS Code用のPython Code Predict 拡張機能（.vsix）をダウンロード](https://github.com)
+
 ---
 
 ## 🏎 motor （単体モーター）
